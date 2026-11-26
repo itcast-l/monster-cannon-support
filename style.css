@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light dark;
+  --ink: #321f45;
+  --muted: #675777;
+  --link: #58368c;
+  --paper: #fbf8ff;
+  --edge: #e6dcee;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.72 -apple-system, BlinkMacSystemFont, "PingFang SC", system-ui, sans-serif;
+}
+body { margin: 0 auto; max-width: 48rem; padding: 0 1.25rem; }
+header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; border-bottom: 1px solid var(--edge); padding: 1.3rem 0; }
+nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+a { color: var(--link); text-underline-offset: .18em; }
+.brand { color: var(--ink); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+nav a[aria-current] { color: var(--ink); font-weight: 700; }
+main { padding: 2.35rem 0 2.75rem; }
+h1 { margin: 0 0 1.25rem; font-size: clamp(1.9rem, 6vw, 2.65rem); line-height: 1.22; }
+h2 { margin: 1.65rem 0 .4rem; font-size: 1.15rem; }
+p { margin: 0 0 1rem; overflow-wrap: break-word; }
+footer { border-top: 1px solid var(--edge); padding: 1.25rem 0; color: var(--muted); font-size: .9rem; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f4edf8; --muted: #c6b6d2; --link: #e0bfff; --paper: #241830; --edge: #533962; }
+}
